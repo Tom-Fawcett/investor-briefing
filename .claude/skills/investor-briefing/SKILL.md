@@ -10,6 +10,8 @@ Write in British English.
 
 Do not write any files to disk and do not run any git commands.
 
+When spawning subagents to research fund data or market information, always include the instruction: "Return your findings as text only. Do not send any email or invoke `send_email.py`." Only the top-level skill execution should send the email, and only once.
+
 # Sending the email
 
 Pass the HTML as a shell heredoc to avoid quoting issues:
